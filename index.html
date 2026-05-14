@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyndryl India | Security Architect / Managed Security Services Application | Shubhankar Chavan</title>
+  <meta name="description" content="A branded Kyndryl India application letter for Security Architect / Managed Security Services by Shubhankar Chavan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --kd-black: #000000;
+      --kd-white: #ffffff;
+      --kd-darkstone-100: #121212;
+      --kd-darkstone-90: #1f1f1f;
+      --kd-darkstone-80: #2a2a2a;
+      --kd-darkstone-70: #3d3d3d;
+      --kd-coolgray-10: #f4f4f4;
+      --kd-coolgray-20: #e0e0e0;
+      --kd-coolgray-40: #a8a8a8;
+      --kd-warmred-50: #ff462d;
+      --kd-warmred-60: #da1e28;
+      --kd-springgreen-20: #a7f0ba;
+      --kd-spruce-60: #005d5d;
+      --kd-link: #0f62fe;
+      --radius: 8px;
+      --shadow: 0 28px 90px rgba(0, 0, 0, 0.28);
+      --shadow-soft: 0 16px 48px rgba(0, 0, 0, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", Arial, Helvetica, sans-serif;
+      color: var(--kd-darkstone-90);
+      background:
+        radial-gradient(circle at 12% 4%, rgba(255, 70, 45, 0.16) 0, transparent 26%),
+        radial-gradient(circle at 88% 0%, rgba(0, 93, 93, 0.16) 0, transparent 30%),
+        linear-gradient(180deg, #ffffff 0%, #f4f4f4 48%, #ffffff 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.055) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72), transparent 74%);
+      z-index: -2;
+    }
+
+    a {
+      color: var(--kd-link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--kd-warmred-50);
+      text-decoration: underline;
+    }
+
+    .page {
+      width: min(1184px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 28px 0 54px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 16px;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 18px 20px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 320px;
+    }
+
+    .brand img {
+      width: 154px;
+      height: auto;
+      display: block;
+    }
+
+    .brand-text {
+      display: grid;
+      gap: 3px;
+    }
+
+    .brand-text strong {
+      color: var(--kd-black);
+      font-size: 16px;
+      line-height: 1.15;
+    }
+
+    .brand-text span {
+      color: var(--kd-darkstone-70);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      background: var(--kd-coolgray-10);
+      color: var(--kd-darkstone-90);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .chip::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--kd-warmred-50);
+      box-shadow: 0 0 18px rgba(255, 70, 45, 0.9);
+    }
+
+    .hero {
+      margin-top: 22px;
+      min-height: 620px;
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius);
+      color: #ffffff;
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.96) 0%, rgba(31, 31, 31, 0.91) 42%, rgba(0, 93, 93, 0.55) 72%, rgba(255, 70, 45, 0.24) 100%),
+        url("https://www.kyndryl.com/content/dam/kyndrylprogram/images/global/careers/images/l1-landing-page/india/india-cybersecurity-16x9-01.jpg") center/cover no-repeat;
+      box-shadow: var(--shadow);
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, transparent 0 47%, rgba(167, 240, 186, 0.16) 47% 48%, transparent 48% 100%),
+        linear-gradient(45deg, transparent 0 62%, rgba(255, 70, 45, 0.22) 62% 63%, transparent 63% 100%);
+      background-size: 104px 104px, 136px 136px;
+      opacity: 0.82;
+      z-index: -1;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -140px;
+      bottom: -150px;
+      width: 470px;
+      height: 470px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 70, 45, 0.45);
+      box-shadow:
+        0 0 0 36px rgba(255, 70, 45, 0.08),
+        0 0 0 78px rgba(167, 240, 186, 0.06),
+        0 0 95px rgba(255, 70, 45, 0.44);
+      z-index: -1;
+    }
+
+    .hero-inner {
+      min-height: 620px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.58fr);
+      gap: 34px;
+      align-items: end;
+      padding: clamp(38px, 6vw, 76px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      color: var(--kd-springgreen-20);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 42px;
+      height: 2px;
+      background: var(--kd-warmred-50);
+      box-shadow: 0 0 18px rgba(255, 70, 45, 0.82);
+    }
+
+    h1 {
+      max-width: 820px;
+      margin: 0;
+      color: #ffffff;
+      font-size: clamp(42px, 7.2vw, 84px);
+      line-height: 1.02;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h1 span {
+      color: var(--kd-warmred-50);
+      text-shadow: 0 0 26px rgba(255, 70, 45, 0.75);
+    }
+
+    .hero-copy {
+      max-width: 760px;
+      margin: 24px 0 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: clamp(17px, 2vw, 22px);
+      line-height: 1.56;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 13px 18px;
+      border-radius: 0;
+      border: 2px solid transparent;
+      font-weight: 700;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .button.primary {
+      color: #ffffff;
+      background: var(--kd-warmred-50);
+      border-color: var(--kd-warmred-50);
+      box-shadow: 0 14px 36px rgba(255, 70, 45, 0.34);
+    }
+
+    .button.primary:hover {
+      color: #000000;
+      background: var(--kd-springgreen-20);
+      border-color: var(--kd-springgreen-20);
+    }
+
+    .button.secondary {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+    }
+
+    .button.secondary:hover {
+      color: #000000;
+      background: #ffffff;
+    }
+
+    .hero-panel {
+      display: grid;
+      gap: 14px;
+    }
+
+    .signal {
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius);
+      background: rgba(0, 0, 0, 0.36);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 18px 55px rgba(0, 0, 0, 0.24);
+    }
+
+    .signal strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--kd-springgreen-20);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .signal p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 15px;
+      line-height: 1.58;
+    }
+
+    main {
+      display: grid;
+      gap: 22px;
+      margin-top: 22px;
+    }
+
+    .section {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(28px, 4vw, 46px);
+      border-radius: var(--radius);
+      border: 1px solid rgba(0, 0, 0, 0.09);
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 6px;
+      background: linear-gradient(180deg, var(--kd-warmred-50), var(--kd-springgreen-20), var(--kd-spruce-60));
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .section-number {
+      flex: 0 0 auto;
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #ffffff;
+      background: var(--kd-black);
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 700;
+      box-shadow: 0 0 0 8px rgba(255, 70, 45, 0.12);
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--kd-black);
+      font-size: clamp(25px, 3vw, 38px);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.72;
+    }
+
+    .letter p {
+      margin: 0 0 16px;
+    }
+
+    .salutation {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--kd-warmred-60);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(300px, 0.54fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .quote-panel {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      align-content: center;
+      min-height: 340px;
+      padding: 26px;
+      border-radius: var(--radius);
+      color: #ffffff;
+      background:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.78)),
+        url("https://www.kyndryl.com/content/dam/kyndrylprogram/images/people/atwork_earnestlookingguy_16x9.jpg") center/cover no-repeat;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .quote-panel::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 7px;
+      background: linear-gradient(90deg, var(--kd-warmred-50), var(--kd-springgreen-20), var(--kd-spruce-60));
+    }
+
+    .quote-panel strong {
+      position: relative;
+      max-width: 390px;
+      color: #ffffff;
+      font-size: 28px;
+      line-height: 1.16;
+      z-index: 1;
+    }
+
+    .quote-panel span {
+      position: relative;
+      display: block;
+      margin-top: 14px;
+      color: rgba(255, 255, 255, 0.84);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 14px;
+      line-height: 1.55;
+      z-index: 1;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .pillar {
+      min-height: 244px;
+      position: relative;
+      overflow: hidden;
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .pillar:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pillar::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--tone), var(--kd-warmred-50));
+    }
+
+    .icon {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      margin: 12px 0 18px;
+      border-radius: 0;
+      color: #ffffff;
+      background: var(--tone);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    }
+
+    .icon svg {
+      width: 26px;
+      height: 26px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .pillar h3 {
+      margin: 0 0 10px;
+      color: var(--kd-black);
+      font-size: 21px;
+      line-height: 1.18;
+    }
+
+    .pillar p {
+      margin: 0;
+      color: var(--kd-darkstone-70);
+      font-size: 15px;
+      line-height: 1.58;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 8px 12px;
+      border-radius: 0;
+      background: var(--kd-coolgray-10);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      color: var(--kd-darkstone-90);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .commitment {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .commitment-item {
+      padding: 20px;
+      border-radius: var(--radius);
+      background: var(--kd-coolgray-10);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .commitment-item strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--kd-black);
+      font-size: 18px;
+    }
+
+    .commitment-item span {
+      display: block;
+      color: var(--kd-darkstone-70);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .signature {
+      display: grid;
+      grid-template-columns: minmax(0, 0.62fr) minmax(320px, 0.38fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .sign-name {
+      position: relative;
+      overflow: hidden;
+      padding: 28px;
+      border-radius: var(--radius);
+      color: #ffffff;
+      background:
+        linear-gradient(135deg, rgba(0, 0, 0, 0.98), rgba(42, 42, 42, 0.96)),
+        repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0 1px, transparent 1px 18px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .sign-name::after {
+      content: "K";
+      position: absolute;
+      right: -12px;
+      bottom: -46px;
+      color: rgba(255, 70, 45, 0.18);
+      font-size: 180px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .sign-name p {
+      position: relative;
+      margin: 0 0 12px;
+      max-width: 650px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+      z-index: 1;
+    }
+
+    .sign-name h2 {
+      position: relative;
+      margin-bottom: 12px;
+      color: #ffffff;
+      font-size: clamp(32px, 5vw, 56px);
+      z-index: 1;
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 0;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      background: #ffffff;
+      color: var(--kd-darkstone-90);
+      font-weight: 700;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-link:hover {
+      color: #ffffff;
+      background: var(--kd-black);
+      border-color: var(--kd-black);
+      text-decoration: none;
+    }
+
+    .contact-link span {
+      color: var(--kd-warmred-50);
+      font-size: 18px;
+    }
+
+    .wish-wrap {
+      position: relative;
+      overflow: hidden;
+      margin-top: 22px;
+      padding: clamp(34px, 6vw, 64px);
+      border-radius: var(--radius);
+      text-align: center;
+      background:
+        linear-gradient(135deg, #000000, #1f1f1f 42%, #005d5d 100%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 18px);
+      border: 1px solid rgba(255, 70, 45, 0.46);
+      box-shadow: var(--shadow);
+    }
+
+    .wish-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -30%;
+      background: conic-gradient(from 220deg, transparent, rgba(255, 70, 45, 0.24), transparent, rgba(167, 240, 186, 0.18), transparent);
+      animation: rotateGlow 14s linear infinite;
+    }
+
+    .wish {
+      position: relative;
+      max-width: 980px;
+      margin: 0 auto;
+      color: #ffffff;
+      font-size: clamp(30px, 5.45vw, 66px);
+      line-height: 1.08;
+      font-weight: 700;
+      text-shadow:
+        0 0 18px rgba(255, 70, 45, 0.84),
+        0 0 44px rgba(0, 93, 93, 0.9),
+        0 0 72px rgba(167, 240, 186, 0.44);
+    }
+
+    @keyframes rotateGlow {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .topbar,
+      .hero-inner,
+      .split,
+      .signature {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        position: static;
+        display: grid;
+      }
+
+      .metadata {
+        justify-content: flex-start;
+      }
+
+      .hero,
+      .hero-inner {
+        min-height: auto;
+      }
+
+      .pillars {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 24px, 1184px);
+        padding-top: 12px;
+      }
+
+      .brand {
+        min-width: 0;
+        align-items: flex-start;
+      }
+
+      .brand img {
+        width: 128px;
+      }
+
+      .chip {
+        width: 100%;
+        white-space: normal;
+      }
+
+      .hero-inner,
+      .section {
+        padding: 28px 20px;
+      }
+
+      .actions,
+      .commitment,
+      .pillars {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar" aria-label="Application header">
+      <div class="brand">
+        <img src="https://www.kyndryl.com/content/dam/kyndrylprogram/kyndryl-logo.svg" alt="Kyndryl logo" />
+        <div class="brand-text">
+          <strong>Kyndryl India</strong>
+          <span>Security Architect / Managed Security Services</span>
+        </div>
+      </div>
+      <div class="metadata" aria-label="Role metadata">
+        <span class="chip">Managed Security</span>
+        <span class="chip">SOC + SIEM</span>
+        <span class="chip">Zero Trust</span>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="Kyndryl inspired hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">Careers at Kyndryl India</p>
+          <h1>Designing resilient security operations for the systems that <span>keep business moving</span>.</h1>
+          <p class="hero-copy">
+            I am applying for the Security Architect / Managed Security Services opportunity with interest in managed security, SOC operations, SIEM, cloud security, zero trust, and ransomware defense.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="mailto:india.careers@kyndryl.com?subject=Application%20for%20Security%20Architect%20%2F%20Managed%20Security%20Services%20-%20Shubhankar%20Chavan">Email Kyndryl Careers</a>
+            <a class="button secondary" href="https://in.linkedin.com/jobs/kyndryl-pune-jobs" target="_blank" rel="noopener">View Job Portal</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Application highlights">
+          <div class="signal">
+            <strong>Applicant</strong>
+            <p>Shubhankar Chavan, MIT-ADT University</p>
+          </div>
+          <div class="signal">
+            <strong>Role alignment</strong>
+            <p>Managed security, SOC workflows, SIEM monitoring, cloud security controls, zero trust thinking, and ransomware resilience.</p>
+          </div>
+          <div class="signal">
+            <strong>Kyndryl focus</strong>
+            <p>Inspired by Kyndryl's work as a technology services leader running and modernizing mission-critical enterprise infrastructure.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <main>
+      <section class="section letter" aria-label="Salutation">
+        <div class="section-title">
+          <span class="section-number">01</span>
+          <h2>Salutation</h2>
+        </div>
+        <span class="salutation">Dear Kyndryl India Hiring Team,</span>
+        <p>
+          I am Shubhankar Chavan from MIT-ADT University, writing to apply for the Security Architect / Managed Security Services opportunity at Kyndryl India. Kyndryl's global focus on technology services, mission-critical infrastructure, modernization, and trusted operations aligns strongly with the security career I am building.
+        </p>
+        <p>
+          I am particularly interested in roles where security is operational, measurable, and resilient: monitoring threats through SOC and SIEM workflows, supporting cloud security controls, applying zero trust principles, and helping organizations prepare for ransomware and disruption scenarios.
+        </p>
+      </section>
+
+      <section class="section" aria-label="Why this company">
+        <div class="section-title">
+          <span class="section-number">02</span>
+          <h2>Why Kyndryl India</h2>
+        </div>
+        <div class="split">
+          <div>
+            <p>
+              Kyndryl's careers experience speaks to building meaningful technology careers inside a global services organization. For me, that is especially compelling because managed security is not only about tools; it is about reliability, disciplined operations, client trust, and continuous improvement.
+            </p>
+            <p>
+              As enterprises modernize across hybrid cloud, identity, infrastructure, and data platforms, security architecture must connect detection, response, governance, and recovery. I would value the chance to learn from Kyndryl's managed services environment and contribute with a careful, documentation-friendly, and operations-first mindset.
+            </p>
+          </div>
+          <aside class="quote-panel">
+            <strong>Security architecture is strongest when it is designed for real operations, not just diagrams.</strong>
+            <span>SOC visibility, SIEM signal quality, zero trust access, cloud guardrails, and ransomware readiness all need to work together.</span>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-label="What I bring">
+        <div class="section-title">
+          <span class="section-number">03</span>
+          <h2>What I Bring</h2>
+        </div>
+        <div class="pillars">
+          <article class="pillar" style="--tone: #000000;">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-2.9 8.4-7 10-4.1-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+            </div>
+            <h3>Managed Security</h3>
+            <p>Interest in structured security operations, service reliability, incident handling routines, and control improvement for enterprise environments.</p>
+          </article>
+          <article class="pillar" style="--tone: #ff462d;">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>
+            </div>
+            <h3>SOC + SIEM</h3>
+            <p>Motivated to work with alert triage, log sources, detection logic, correlation thinking, and security monitoring documentation.</p>
+          </article>
+          <article class="pillar" style="--tone: #005d5d;">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .8-7.9A6 6 0 0 0 6.4 8.5 4.8 4.8 0 0 0 7 18z"/><path d="M12 11v4"/><path d="M10 13h4"/></svg>
+            </div>
+            <h3>Cloud Security</h3>
+            <p>Focus on cloud guardrails, identity-aware controls, secure configuration, monitoring, and risk reduction for modern infrastructure.</p>
+          </article>
+          <article class="pillar" style="--tone: #3d3d3d;">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16"/><path d="M12 4v16"/><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg>
+            </div>
+            <h3>Zero Trust + Resilience</h3>
+            <p>Interest in least privilege, segmentation, recovery planning, ransomware defense, and practical security architecture that limits blast radius.</p>
+          </article>
+        </div>
+        <div class="tags" aria-label="Skill tags">
+          <span class="tag">Managed Security</span>
+          <span class="tag">SOC</span>
+          <span class="tag">SIEM</span>
+          <span class="tag">Cloud Security</span>
+          <span class="tag">Zero Trust</span>
+          <span class="tag">Ransomware Defense</span>
+          <span class="tag">Detection Engineering</span>
+          <span class="tag">Incident Response</span>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Commitment block">
+        <div class="section-title">
+          <span class="section-number">04</span>
+          <h2>My Commitment</h2>
+        </div>
+        <p>
+          If selected, I will bring a disciplined and teachable approach to Kyndryl's managed security environment. I will focus on learning the operational context, documenting clearly, supporting reliable processes, and developing the judgment needed to protect enterprise infrastructure at scale.
+        </p>
+        <div class="commitment">
+          <div class="commitment-item">
+            <strong>Operate with discipline</strong>
+            <span>Respect security runbooks, escalation paths, evidence quality, and consistent follow-through.</span>
+          </div>
+          <div class="commitment-item">
+            <strong>Learn the client context</strong>
+            <span>Understand how cloud, infrastructure, SOC, and identity decisions affect real business continuity.</span>
+          </div>
+          <div class="commitment-item">
+            <strong>Improve visibility</strong>
+            <span>Support cleaner signal, better notes, useful dashboards, and more actionable security monitoring.</span>
+          </div>
+          <div class="commitment-item">
+            <strong>Build resilience</strong>
+            <span>Contribute to practical controls that reduce risk from ransomware, misconfiguration, and access exposure.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Sign-off and contact links">
+        <div class="section-title">
+          <span class="section-number">05</span>
+          <h2>Sign-Off</h2>
+        </div>
+        <div class="signature">
+          <div class="sign-name">
+            <p>Thank you for considering my application for the Security Architect / Managed Security Services role.</p>
+            <h2>Shubhankar Chavan</h2>
+            <p>MIT-ADT University</p>
+            <p>Applying with interest in managed security, SOC, SIEM, cloud security, zero trust architecture, and ransomware defense.</p>
+          </div>
+          <div class="contact-grid">
+            <a class="contact-link" href="mailto:india.careers@kyndryl.com">Kyndryl Careers Email <span>&rarr;</span></a>
+            <a class="contact-link" href="mailto:shubhankarchavan01@gmail.com">Email Me <span>&rarr;</span></a>
+            <a class="contact-link" href="tel:+919657526862">Phone <span>&rarr;</span></a>
+            <a class="contact-link" href="https://shubhankargithub.github.io/SHUBHANKAR/" target="_blank" rel="noopener">Portfolio <span>&rarr;</span></a>
+            <a class="contact-link" href="https://github.com/shubhankargithub" target="_blank" rel="noopener">GitHub <span>&rarr;</span></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/shubhankarchavan/" target="_blank" rel="noopener">LinkedIn <span>&rarr;</span></a>
+            <a class="contact-link" href="http://g.co/kgs/Z9ug8w" target="_blank" rel="noopener">Google Profile <span>&rarr;</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wish-wrap" aria-label="Closing wish">
+      <p class="wish">Wishing Kyndryl India continued success and leadership in mission-critical infrastructure, managed security, and resilient digital operations.</p>
+    </footer>
+  </div>
+</body>
+</html>
